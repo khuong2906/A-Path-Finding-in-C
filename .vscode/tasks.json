@@ -1,0 +1,37 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build astar (all files)",
+            "type": "process",
+            "command": "C:/msys64/ucrt64/bin/g++.exe",
+            "args": [
+                "-Wall",
+                "-Wextra",
+                "-std=c++11",
+                "-g",
+                "-static",
+                "${workspaceFolder}/PathNode.cpp",
+                "${workspaceFolder}/Algo.cpp",
+                "${workspaceFolder}/main.cpp",
+                "-o",
+                "${workspaceFolder}/astar.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": { "PATH": "C:/msys64/ucrt64/bin;${env:PATH}" }
+            },
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": true }
+        },
+        {
+            "label": "Run astar tests",
+            "type": "process",
+            "command": "${workspaceFolder}/astar.exe",
+            "options": { "cwd": "${workspaceFolder}" },
+            "dependsOn": "Build astar (all files)",
+            "problemMatcher": [],
+            "group": { "kind": "test", "isDefault": true }
+        }
+    ]
+}
