@@ -3,3 +3,11 @@ test_app
 astar
 CLAUDE.md
 .claude/
+.vscode
+
+# Submission packaging (rebuild from the source files)
+23552638/
+*.rar
+
+# Report (kept out of the repository)
+report/

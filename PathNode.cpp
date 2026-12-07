@@ -6,6 +6,7 @@ PathNode* createNode(const std::string& name, double g, double h) {
     node->g = g;
     node->h = h;
     node->f = g + h;
+    node->pSafe = 0.0;
     node->next = nullptr;
     return node;
 }
