@@ -8,3 +8,6 @@ CLAUDE.md
 # Submission packaging (rebuild from the source files)
 23552638/
 *.rar
+
+# Report (kept out of the repository)
+report/
