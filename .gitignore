@@ -4,3 +4,7 @@ astar
 CLAUDE.md
 .claude/
 .vscode
+
+# Submission packaging (rebuild from the source files)
+23552638/
+*.rar
